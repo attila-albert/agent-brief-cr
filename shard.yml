@@ -1,0 +1,7 @@
+name: agent_brief
+version: 0.1.0
+description: Write a six-line project brief before handing a task to an AI coding agent
+authors:
+  - Ninja Builder Team
+crystal: ">= 1.0.0"
+license: MIT
